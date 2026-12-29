@@ -1,0 +1,21 @@
+# macOS / editor files
+.DS_Store
+.vscode/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Logs, backups, and temporary files
+*.log
+*.bak
+*.tmp
+
+# Dependencies
+/vendor/
+
+# Local database exports / data (keep database/schema.sql tracked)
+*.dump
+*.sqlite
