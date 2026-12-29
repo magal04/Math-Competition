@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php
 /**
  * Database connection for Math Competition.
@@ -23,3 +24,27 @@ if ($conn->connect_error) {
 }
 
 $conn->set_charset('utf8mb4');
+=======
+
+<?php
+
+$host = "localhost";
+$username = "root";
+$password = "";
+$database = "math_competition";
+
+$conn = new mysqli(
+    $host,
+    $username,
+    $password,
+    $database
+);
+
+if ($conn->connect_error) {
+    die("Database connection failed.");
+}
+
+$conn->set_charset("utf8mb4");
+
+?>
+>>>>>>> a9e814ade75c5e5386dec65d7bdbc97ccb54544f

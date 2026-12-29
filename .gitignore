@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # macOS / editor files
 .DS_Store
 .vscode/
@@ -19,3 +20,9 @@ config.local.php
 # Local database exports / data (keep database/schema.sql tracked)
 *.dump
 *.sqlite
+=======
+.DS_Store
+.env
+config.local.php
+*.log
+>>>>>>> a9e814ade75c5e5386dec65d7bdbc97ccb54544f
